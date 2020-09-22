@@ -18,11 +18,11 @@ in case You can customize the pin assignment to reflect your wiring, this is the
 
 There are 13 possible gpio with button order: Y-,Y+,X-,X+,start,select,a,b,tr,y,x,tl,hk. Use -1 for unused pins. 
 
-2. create the game-hat.conf file in the directory /storage/.config/modules-load.d with this content:
+2. create the mk_arcade_joystick_rpi.conf file in the directory /storage/.config/modules-load.d with this content:
 
 `mk_arcade_joystick_rpi` 
 
-that's it, reboot then do binding in the retroarch input interface, You'll need a keyboard or another configured controller to navigate in the retroarch UI.
+that's it, reboot then do binding in the retroarch input interface, You'll need a keyboard or another already configured controller to navigate in the retroarch UI.
  
 In case You can test the controller 1 with 
 
